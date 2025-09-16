@@ -1,0 +1,101 @@
+:root {
+  --gray40: #f8fbff;
+  --gray50: #ffffff;
+  --gray75: #fafafa;
+  --gray100: #f5f5f5;
+  --gray200: #eaeaea;
+  --gray300: #e1e1e1;
+  --gray400: #cacaca;
+  --gray500: #b3b3b3;
+  --gray600: #8e8e8e;
+  --gray700: #6e6e6e;
+  --gray800: #4b4b4b;
+  --gray900: #2c2c2c;
+
+  --blue40: #ffffff;
+  --blue50: #7f9ab1;
+  --blue75: #7993ad;
+  --blue100: #738ca9;
+  --blue200: #687ea0;
+  --blue300: #5c7198;
+  --blue400: #50638f;
+  --blue500: #445687;
+  --blue600: #384a7f;
+  --blue700: #2a3d76;
+  --blue800: #1a316e;
+  --blue900: #012666;
+  --blue1000: #012666;
+
+  --primary400: #2680eb;
+  --primary500: #1473e6;
+  --primary600: #0d66d0;
+  --primary700: #095aba;
+
+  --font-size-xlarge: 36px;
+  --font-size-large: 24px;
+  --font-size-normal: 16px;
+  --font-size-small: 14px;
+  --font-size-xsmall: 12px;
+
+  --grid-size-small: 576px;
+  --grid-size-medium: 768px;
+  --grid-size-large: 992px;
+  --grid-size-xlarge: 1140px;
+
+  --red400: #e34850;
+  --red500: #d7373f;
+  --red600: #c9252d;
+  --red700: #bb121a;
+
+  --yellow50: #fef2e3;
+  --yellow75: #ffe7ce;
+  --yellow100: #ffe2c3;
+  --yellow200: #ffd8af;
+  --yellow300: #ffcd9a;
+  --yellow400: #ffae5b;
+  --yellow500: #fda951;
+  --yellow600: #fca345;
+  --yellow700: #fb9e3a;
+  --yellow800: #f9992d;
+  --yellow900: #f7941d;
+
+  --green400: #2d9d78;
+  --green500: #268e6c;
+  --green600: #12805c;
+  --green700: #107154;
+
+  --msgColor: #ffffff;
+
+  --icon: #7f9ab1;
+}
+
+[data-theme="dark"] {
+  --gray40: #323232;
+  --gray50: #252525;
+  --gray75: #2f2f2f;
+  --gray100: #323232;
+  --gray200: #3e3e3e;
+  --gray300: #4a4a4a;
+  --gray400: #5a5a5a;
+  --gray500: #6e6e6e;
+  --gray600: #909090;
+  --gray700: #b9b9b9;
+  --gray800: #e3e3e3;
+  --gray900: #ffffff;
+
+  --yellow50: #f7941d;
+  --yellow75: #fca345;
+  --yellow100: #fb9e3a;
+  --yellow200: #f9992d;
+  --yellow300: #fda951;
+  --yellow400: #ffae5b;
+  --yellow500: #ffcd9a;
+  --yellow600: #ffd8af;
+  --yellow700: #ffe2c3;
+  --yellow800: #ffe7ce;
+  --yellow900: #fef2e3;
+
+  --blue40: #012666;
+  --blue1000: #ffffff;
+  --icon: #ffffff;
+}

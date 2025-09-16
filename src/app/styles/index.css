@@ -1,0 +1,185 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margin */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+/* Set core root defaults */
+html:focus-within {
+  scroll-behavior: smooth;
+  /* // font-size: 62.5%; */
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+input:-webkit-autofill {
+  background-color: var(--gray50) !important; /* Set the background color */
+  color: inherit !important; /* Maintain the text color */
+  box-shadow: 0 0 0px 1000px var(--gray50) inset; /* Avoid the yellow shadow */
+  -webkit-text-fill-color: inherit !important; /* Inherit the text color */
+}
+
+/* For Firefox */
+input:autofill {
+  background-color: var(--gray50) !important;
+  color: inherit !important;
+}
+
+/* Remove all animations and transitions for people that prefer not to see them */
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 0.7rem;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray200);
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--yellow700);
+  border-radius: 5px;
+}
+
+.custom-table .ant-table-thead > tr > th {
+  background-color: var(--gray50) !important; /* Header background */
+  color: var(--yellow900) !important; /* Header text color - primary color */
+  font-weight: bold;
+  padding: 10px 0;
+}
+
+.custom-table .ant-table-tbody > tr > td {
+  padding: 4px 0 !important;
+}
+
+.custom-table .ant-table-thead > tr > th::before {
+  content: none !important; /* Remove the pseudo-element */
+  border: none !important; /* Remove any borders */
+}
+
+.custom-badge .ant-badge-status-dot {
+  width: 10px !important; /* Change the dot size */
+  height: 10px !important; /* Change the dot size */
+}
+
+.ant-descriptions-item-label {
+  padding-bottom: 0px !important; /* Reduce label spacing */
+  font-weight: bold;
+}
+
+.ant-descriptions-item-content {
+  margin-top: -8px !important; /* Reduce space between label and value */
+}
+
+.ant-menu-item {
+  font-weight: 600 !important;
+}
+
+/* ScrollableModal.css */
+
+/* Make the modal header stick to the top */
+.scrollable-modal .ant-modal-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--gray50); /* Match your theme's background color */
+  padding: 16px 24px;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid var(--gray200);
+}
+
+/* Ensure the close button stays in position */
+.scrollable-modal .ant-modal-close {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  z-index: 20;
+}
+
+/* Adjust the content area to accommodate the fixed header */
+.scrollable-modal .ant-modal-body {
+  padding-top: 24px;
+}
+
+/* Add some styling for better appearance */
+.scrollable-modal .ant-modal-content {
+  overflow: hidden;
+}
+
+/* For Ant Design v5, you might need this additional style */
+.scrollable-modal .ant-modal-content {
+  padding: 0;
+}
+
+.scrollable-modal .ant-modal-footer {
+  position: sticky;
+  bottom: 0;
+  background: var(--gray50);
+  border-top: 1px solid var(--gray200);
+  padding: 10px 16px;
+}
+
+/* Select text truncation */
+.ant-select-selection-item {
+  overflow: hidden;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+}
