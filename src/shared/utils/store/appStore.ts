@@ -2,12 +2,15 @@ import { create } from 'zustand';
 import { devtools } from 'zustand/middleware';
 import { createSelectors } from '~shared/lib/zustand';
 import { DEFAULT_LOCALE, LOCALE_CONFIG, LocaleTypeEnum } from '~shared/utils/constant';
+import { UserRole } from '~shared/utils/constant/userRole.ts';
 
 
 interface AppState {
   locale: string;
+  userRole: UserRole | '';
 
   setLocale: (locale: string) => void;
+  setUserRole: (role: UserRole | '') => void;
 }
 
 
@@ -19,12 +22,16 @@ function getStoredItem<T>(key: string, defaultValue: T, validator: any): T {
 function createAppState(set: (state: Partial<AppState>) => void): AppState {
 
   return {
+    userRole: '',
     locale: getStoredItem(LOCALE_CONFIG, DEFAULT_LOCALE, LocaleTypeEnum),
 
 
     setLocale: (locale) => {
       localStorage.setItem(LOCALE_CONFIG, locale);
       set({ locale });
+    },
+    setUserRole: (userRole) => {
+      set({ userRole });
     },
   };
 }

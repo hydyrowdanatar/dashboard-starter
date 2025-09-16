@@ -85,7 +85,12 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({
       },
       Typography: {
         fontSize: 16,
-      }
+      },
+      Space: {
+        bodyBg: '#141414',
+      },
+
+
     },
   };
 
